@@ -1,0 +1,20 @@
+{
+  "name": "pitflow-irve",
+  "version": "0.1.0",
+  "license": "MIT",
+  "type": "module",
+  "description": "Normalize and filter French IRVE charging points",
+  "exports": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc --strict --target es2022 --module nodenext --declaration --outDir dist index.ts",
+    "test": "npm run build && node --test test.mjs",
+    "prepare": "npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
